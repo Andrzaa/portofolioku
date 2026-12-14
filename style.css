@@ -1,0 +1,204 @@
+body{background-image: url(images\ \(2\).jpeg);
+  background-size: cover;       /* memenuhi area tanpa distorsi */
+  background-position: center;  /* posisi gambar di tengah */
+  background-repeat: no-repeat; /* tidak mengulang gambar */
+  min-height: 100vh;     ;
+font-family:'Times New Roman', Times, serif}
+header{border-style: solid; 
+border: radius 8px;
+padding: 5px;
+background-color:rgb(101, 143, 53)}
+
+nav{border: 2px solid; 
+background-color: rgb(214, 226, 240);}
+
+nav li a {
+  display: inline-block;
+  padding: 6px 12px;
+  border: 1px solid #94a3b8;
+  border-radius: 0px;
+  text-decoration: none; 
+  color: inherit;
+}
+
+nav li a:hover {
+  background-color: rgb(101, 143, 53)
+}
+nav ul {
+  display: flex;        
+  gap: 16px;            
+  list-style: none;     
+  padding-left: 0;   
+  margin: 0;
+  align-items: center;  
+}
+
+main{background-color:rgb(34, 119, 34) ;
+border-style: solid;
+border: 1px solid;
+padding:12px;
+}
+
+section{border: 2px solid;
+background-color: rgb(37, 90, 37);
+padding:12px;
+}
+
+aside{border :1px solid;
+background-color:rgb(37, 90, 37);
+place-items: center;}
+
+#foto {
+  display: block;
+  margin: 0 auto;
+}
+
+#sosmed{ display: inline-block;
+  padding: 6px 12px;
+ 
+  border-radius: 0px;
+  text-decoration: none; 
+  color: inherit;
+  display: flex;
+  justify-content: center;
+  gap: 12px;}
+
+  #aaa{color:#f1f5f9;}
+
+  section a {
+  color:White;}
+  
+
+
+
+section a:hover {
+  color: #fde047; /* warna berubah saat kursor berada di atas link */
+}
+
+aside a:hover{color: rgb(68, 59, 9);}
+
+.layout-utama {
+  display: flex;
+  gap: 20px;             
+  align-items:flex-start;
+  flex-wrap: wrap;   
+  margin-top: 16px; 
+  padding-bottom: 10px;   
+}
+
+.layout-utama main {
+  flex: 3;               
+  min-width: 280px;
+}
+
+.layout-utama aside {
+  flex: 1;               
+  min-width: 240px;
+}
+
+.sosmed {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 16px;
+  margin-top: 8px;
+}
+
+.sosmed a {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 10px;
+  text-decoration: none;
+}
+
+.fa-github {
+  color: #000000;
+}
+
+.fa-instagram {
+  color: #000000;
+}
+
+footer {
+  width: 100%;
+  clear: both;
+  margin-top: 20px;
+}
+
+hr {
+  display: none;
+}
+
+h1{color: white;}
+
+main h3{color: white;}
+
+  aside p,aside h3{color: white}
+
+  .kotak-konten {
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.isi-projek {
+  display: flex;
+  align-items: center; /* sejajarkan posisi vertikal gambar & teks */
+  gap: 16px;           /* jarak antara logo dan paragraf */
+  margin-top: 10px;
+}
+
+.gambar-projek {
+  width: 100px;        /* sesuaikan ukuran logo */
+  height: auto;
+  flex-shrink: 0;      /* jaga ukuran logo tidak gepeng saat teks panjang */
+}
+
+
+#wq {color: white;}
+
+.baris-projek {
+  display: flex;
+  align-items: center; /* atau flex-start kalau mau rata atas */
+  gap: 16px;
+}
+
+.info-projek {
+  display: flex;
+  flex-direction: column; /* bikin Jawa# di atas tanggal */
+  gap: 4px;
+  flex-shrink: 0;         /* mencegah tulisan tanggal terpotong sempit */
+}
+
+.info-projek h3,
+.info-projek p {
+  margin: 0;
+}
+
+.gambar-projek {
+  width: 90px;
+  height: auto;
+  flex-shrink: 0;
+}
+
+.deskripsi-projek {
+  margin: 0;
+}
+
+aside a {color: #f1f5f9;}
+
+#qzz {border-style: solid; 
+border: radius 8px;
+padding: 5px;
+background-color:rgb(101, 143, 53);
+display: grid;
+gap: 16 px;}
+
+#paa {background-color:white;
+border-radius: 12px;}
+
+#xx {background-color:rgb(20, 148, 105);
+border-radius: 12px;}
+
+#po {display:flex;
+  text-align: center;}
